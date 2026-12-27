@@ -1,0 +1,11 @@
+[Unit]
+Description=Retry Pixel Blue registry migration while on the bridge release
+ConditionPathExists=!/var/lib/pixel-blue-migrate/switched
+
+[Timer]
+OnBootSec=5min
+OnUnitInactiveSec=6h
+RandomizedDelaySec=90s
+
+[Install]
+WantedBy=timers.target

@@ -5,3 +5,5 @@
 docker:
   ghcr.io/zhchmmx/pixel-blue:
     use-sigstore-attachments: true
+  ghcr.io/zhoneworks/pixel-blue:
+    use-sigstore-attachments: true
