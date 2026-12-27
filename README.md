@@ -12,7 +12,7 @@ There are several ways for Pixelbook users to install this image on their device
 
 ## Option 1: Install Pixel Blue from ISO file
 
-Visit [Pixel Blue Download Page](https://pixel-blue.pages.dev/) to download the latest `.iso` file.
+Visit [Pixel Blue Download Page](https://pixel-blue.zhoneworks.com/) to download the latest `.iso` file.
 
 ### Building the ISO locally
 
@@ -58,7 +58,7 @@ Pixel Blue is published in three channels. Pick the one you want and use the mat
 `latest` follows the upstream Universal Blue `latest` image and always tracks the newest Fedora.
 
 ```bash
-sudo bootc switch ghcr.io/zhchmmx/pixel-blue:latest
+sudo bootc switch --enforce-container-sigpolicy ghcr.io/zhoneworks/pixel-blue:latest
 ```
 
 ### Testing channel
@@ -66,7 +66,7 @@ sudo bootc switch ghcr.io/zhchmmx/pixel-blue:latest
 `testing` is the preview channel for `latest`. It is built from the same upstream `latest` base, so it only differs by the changes that are being validated before they land in `latest`. Use it if you want to test upcoming changes early.
 
 ```bash
-sudo bootc switch ghcr.io/zhchmmx/pixel-blue:testing
+sudo bootc switch --enforce-container-sigpolicy ghcr.io/zhoneworks/pixel-blue:testing
 ```
 
 ### Pinning to a specific build
@@ -74,7 +74,7 @@ sudo bootc switch ghcr.io/zhchmmx/pixel-blue:testing
 Every build is also published with a version tag, so you can freeze to an exact build:
 
 ```bash
-sudo bootc switch ghcr.io/zhchmmx/pixel-blue:20261024.42
+sudo bootc switch --enforce-container-sigpolicy ghcr.io/zhoneworks/pixel-blue:"${VERSION:?Set VERSION to a published zhoneworks tag}"
 ```
 
 After that, you may reboot your device to see the changes. Hosts tracking a moving channel (`latest` or `testing`) receive new builds automatically; users pinned to a version tag will not receive updates until they switch back to a channel.

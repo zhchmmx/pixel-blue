@@ -15,7 +15,7 @@
 # only what is ours: the payload image, our Flatpaks, our Anaconda profile.
 #
 # Environment:
-#   PAYLOAD_REF         image to install, e.g. ghcr.io/zhchmmx/pixel-blue:latest
+#   PAYLOAD_REF         image to install, e.g. ghcr.io/zhoneworks/pixel-blue:latest
 #   PAYLOAD_TARGET_REF  reference the installed system follows (default PAYLOAD_REF)
 #   PRODUCT             product name shown by the installer (default "Pixel Blue")
 #   VERSION             Fedora release to build the installer from (default 44)

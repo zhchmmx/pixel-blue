@@ -2,7 +2,7 @@
 # Pixel Blue branding RPM (pixel-blue-logos)
 #
 # The logo payload lives in the pixel-blue-logos RPM (dist-git-style sibling
-# repo zhchmmx/pixel-blue-logos, generic-logos pattern: Provides: system-logos,
+# repo zhoneworks/pixel-blue-logos, generic-logos pattern: Provides: system-logos,
 # Conflicts: fedora-logos), published through Copr.
 
 set -ouex pipefail

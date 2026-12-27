@@ -72,8 +72,9 @@ jobs:
           echo "DEFAULT_TAG=${STREAM}" >> $GITHUB_ENV
 
           # Only main (latest) and the testing branch publish; pull requests never push.
+          # Never publish the destination configuration from the legacy repository.
           PUSH_IMAGE=false
-          if [ "${{ github.event_name }}" != "pull_request" ] && { [ "$REF" = "main" ] || [ "$REF" = "testing" ]; }; then
+          if [ "$GITHUB_REPOSITORY" = "zhoneworks/pixel-blue" ] && [ "${{ github.event_name }}" != "pull_request" ] && { [ "$REF" = "main" ] || [ "$REF" = "testing" ]; }; then
             PUSH_IMAGE=true
           fi
           echo "PUSH_IMAGE=${PUSH_IMAGE}" >> $GITHUB_ENV
